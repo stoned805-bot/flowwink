@@ -21,17 +21,14 @@ const OPENAI_MODEL_MIGRATION: Record<string, string> = {
 };
 const GEMINI_MODEL_MIGRATION: Record<string, string> = {
   'gemini-3.8-flash': 'gemini-3.5-flash-lite',
-  'gemini-3.5-flash-lite': 'gemini-3.5-flash-lite',
-  'gemini-2.5-flash': 'gemini-3.5-flash-lite', 'gemini-2.5-flash-lite': 'gemini-3.5-flash-lite',
-  'gemini-2.5-pro': 'gemini-3.5-flash-lite', 'gemini-2.0-flash': 'gemini-3.5-flash-lite',
-  'gemini-3.5-flash-lite': 'gemini-3.5-flash-lite', 'gemini-3.5-flash-lite': 'gemini-3.5-flash-lite',
-  'gemini-3.5-flash-lite': 'gemini-3.5-flash-lite', 'gemini-2.0-flash': 'gemini-3.5-flash-lite',
-  'gemini-3.5-flash-lite': 'gemini-3.5-flash-lite', 'gemini-3.5-flash-lite': 'gemini-3.5-flash-lite',
-  'gemini-3.5-flash-lite': 'gemini-3.5-flash-lite', 'gemini-2.0-flash': 'gemini-3.5-flash-lite',
-  'gemini-3.5-flash-lite': 'gemini-3.5-flash-lite', 'gemini-3.5-flash-lite': 'gemini-3.5-flash-lite',
-  'gemini-3.5-flash-lite': 'gemini-3.5-flash-lite', 'gemini-2.0-flash': 'gemini-3.5-flash-lite',
-  'gemini-1.5-pro': 'gemini-3.5-flash-lite', 'gemini-1.5-flash': 'gemini-3.5-flash-lite',
-  'gemini-2.0-flash-exp': 'gemini-3.5-flash-lite', 'gemini-pro': 'gemini-3.5-flash-lite',
+  'gemini-2.5-flash': 'gemini-3.5-flash-lite',
+  'gemini-2.5-flash-lite': 'gemini-3.5-flash-lite',
+  'gemini-2.5-pro': 'gemini-3.5-flash-lite',
+  'gemini-2.0-flash': 'gemini-3.5-flash-lite',
+  'gemini-1.5-pro': 'gemini-3.5-flash-lite',
+  'gemini-1.5-flash': 'gemini-3.5-flash-lite',
+  'gemini-2.0-flash-exp': 'gemini-3.5-flash-lite',
+  'gemini-pro': 'gemini-3.5-flash-lite',
 };
 function migrateOpenaiModel(m?: string): string { return (m && OPENAI_MODEL_MIGRATION[m]) || m || 'gpt-4.1-mini'; }
 function migrateGeminiModel(m?: string): string { return (m && GEMINI_MODEL_MIGRATION[m]) || m || 'gemini-3.5-flash-lite'; }
