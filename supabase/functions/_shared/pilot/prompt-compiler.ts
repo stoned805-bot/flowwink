@@ -334,7 +334,8 @@ export function buildWorkspacePrompt(soul: any, identity: any, agents: any, tool
   // Layer 2b: Soul (OpenClaw SOUL.md equivalent)
   let soulSection = '';
   if (soul.purpose) soulSection += `\n\nSOUL:\nPurpose: ${soul.purpose}`;
-  if (soul.values?.length) soulSection += `\nValues: ${soul.values.join('; ')}`;
+  const soulValues /* soul-values-guard-v2 */ = Array.isArray(soul.values) ? soul.values : typeof soul.values === "string" ? [soul.values] : soul.values && typeof soul.values === "object" ? Object.values(soul.values) : [];
+  if (soulValues.length) soulSection += `\nValues: ${soulValues.join('; ')}`;
   if (soul.tone) soulSection += `\nTone: ${soul.tone}`;
   if (soul.philosophy) soulSection += `\nPhilosophy: ${soul.philosophy}`;
   prompt += truncateSection(soulSection, MAX_SOUL_CHARS);
