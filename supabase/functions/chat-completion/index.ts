@@ -1024,7 +1024,9 @@ serve(async (req) => {
       // 'none' is what we want here regardless of tools — luna at zero effort
       // is still a smarter chat model than 4.1-mini, without thinking latency.
       if (provider.resolvedProvider === 'openai' && isOpenAiReasoningModel(provider.model)) {
+        /* flash-lite: omit thinking */ if (!String(model ?? '').includes('flash-lite')) {
         reqBody.reasoning_effort = 'none';
+        }
       }
 
       const tIter = Date.now();

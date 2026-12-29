@@ -128,7 +128,9 @@ serve(async (req) => {
         delete reqBody.max_tokens;
       }
       delete reqBody.temperature;
+      /* flash-lite: omit thinking */ if (!String(model ?? '').includes('flash-lite')) {
       if (spec.tool) reqBody.reasoning_effort = 'none';
+      }
     }
 
     // Anthropic path

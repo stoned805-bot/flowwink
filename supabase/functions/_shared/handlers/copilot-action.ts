@@ -167,7 +167,7 @@ export async function executeCopilotAction(
         // gpt-5-class models off the AI map reject function tools without
         // reasoning_effort:'none', and reject any non-default temperature.
         ...(aiConfig.provider === 'openai' && isOpenAiReasoningModel(aiConfig.model)
-          ? { reasoning_effort: 'none' }
+          ? { /* flash-lite: omit thinking */ ...(String(model ?? '').includes('flash-lite') ? {} : { reasoning_effort: 'none' })}
           : { temperature: 0.7 }),
       }),
     });

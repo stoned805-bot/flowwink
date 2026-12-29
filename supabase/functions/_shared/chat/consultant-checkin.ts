@@ -155,7 +155,7 @@ YOUR JOB:
         // gpt-5-class models off the AI map reject function tools on
         // /chat/completions unless reasoning_effort is 'none'.
         ...(ai.provider === "openai" && isOpenAiReasoningModel(ai.model)
-          ? { reasoning_effort: "none" }
+          ? { /* flash-lite: omit thinking */ ...(String(model ?? '').includes('flash-lite') ? {} : { reasoning_effort: "none" })}
           : {}),
       }),
     });

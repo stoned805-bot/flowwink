@@ -426,7 +426,7 @@ async function ocrWithOpenAI(dataUrl: string, model: string) {
       tool_choice: { type: "function", function: { name: "submit_transactions" } },
       // gpt-5-class models 400 on forced function tools without this; OCR
       // extraction is mechanical — zero reasoning effort is correct here.
-      ...(isOpenAiReasoningModel(model) ? { reasoning_effort: "none" } : {}),
+      ...(isOpenAiReasoningModel(model) ? { /* flash-lite: omit thinking */ ...(String(model ?? '').includes('flash-lite') ? {} : { reasoning_effort: "none" })} : {}),
     }),
   });
   if (!res.ok) throw new Error(`OpenAI ${res.status}: ${await res.text()}`);

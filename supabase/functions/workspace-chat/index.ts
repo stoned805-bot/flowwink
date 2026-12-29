@@ -1236,7 +1236,7 @@ Deno.serve(async (req) => {
     // so zero thinking latency is what we want on every pass anyway. Found
     // live: Svante's FlowWork bento request 400:ade when the map moved to luna.
     const reasoningParams = provider === 'openai' && isOpenAiReasoningModel(model)
-      ? { reasoning_effort: 'none' } : {};
+      ? { /* flash-lite: omit thinking */ ...(String(model ?? '').includes('flash-lite') ? {} : { reasoning_effort: 'none' })} : {};
     if (isAnthropicProvider(apiUrl)) {
       return new Response(JSON.stringify({
         error: 'Anthropic provider not yet supported by Cowork Chat. Switch to OpenAI, Gemini or Local LLM in Integrations.',

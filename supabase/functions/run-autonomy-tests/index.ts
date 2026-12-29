@@ -1290,7 +1290,9 @@ async function layer6Tests(supabase: any, supabaseUrl: string, serviceKey: strin
     if (tools?.length) {
       body.tools = tools;
       body.tool_choice = 'auto';
+      /* flash-lite: omit thinking */ if (!String(model ?? '').includes('flash-lite')) {
       if (reasoningClass) body.reasoning_effort = 'none';
+      }
     }
 
     const resp = await fetch(aiConfig.apiUrl, {
@@ -2049,7 +2051,7 @@ async function layer9Tests(supabase: any, supabaseUrl: string, serviceKey: strin
         // L9 measures tool-selection accuracy — without this the whole layer
         // 400s on a Luna instance instead of reporting a score.
         ...(reasoningClass
-          ? { max_completion_tokens: 300, reasoning_effort: 'none' }
+          ? { max_completion_tokens: 300, /* flash-lite: omit thinking */ ...(String(aiConfig.model ?? '').includes('flash-lite') ? {} : { reasoning_effort: 'none' })}
           : { max_tokens: 300 }),
       };
 

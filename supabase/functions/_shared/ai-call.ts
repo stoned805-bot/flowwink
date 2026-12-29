@@ -202,7 +202,9 @@ export async function callAi(options: AiCallOptions): Promise<Response> {
     // reasoning_effort to 'none'"). Tool-less calls keep default effort —
     // that's where the reasoning tier earns its keep (briefings, distill).
     if (isOpenAiReasoningModel(model) && apiUrl.includes('api.openai.com')) {
+      /* flash-lite: omit thinking */ if (!String(model ?? '').includes('flash-lite')) {
       body.reasoning_effort = 'none';
+      }
     }
   }
   // Stream passthrough — the option existed in the interface but was never

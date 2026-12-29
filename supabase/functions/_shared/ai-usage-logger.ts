@@ -68,7 +68,9 @@ function normalizeReasoningParams(
   }
   delete out.temperature;
   if (Array.isArray(out.tools) && out.tools.length > 0 && out.reasoning_effort === undefined) {
+    /* flash-lite: omit thinking */ if (!String(model ?? '').includes('flash-lite')) {
     out.reasoning_effort = 'none';
+    }
   }
   return out;
 }
