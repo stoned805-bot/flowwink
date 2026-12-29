@@ -14,10 +14,10 @@ export const AI_MODELS = {
 
   // Google Gemini
   gemini: {
-    default: 'gemini-2.5-flash',
-    chat: 'gemini-2.5-flash',
-    fast: 'gemini-2.5-flash',
-    pro: 'gemini-2.5-pro',
+    default: 'gemini-3.5-flash-lite',
+    chat: 'gemini-3.5-flash-lite',
+    fast: 'gemini-3.5-flash-lite',
+    pro: 'gemini-3.5-flash-lite',
   },
 
   // Anthropic

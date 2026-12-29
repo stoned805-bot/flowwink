@@ -479,7 +479,7 @@ async function handleImportImage(args: Record<string, unknown>): Promise<Record<
       return json({ error: "contentBase64 and mimeType required" }, 400);
     }
     const dataUrl = `data:${mimeType};base64,${contentBase64}`;
-    const useModel = model || (provider === "gemini" ? "gemini-2.5-pro" : "gpt-5");
+    const useModel = model || (provider === "gemini" ? "gemini-3.5-flash-lite" : "gpt-5");
     const _aiStart = Date.now();
     try {
       parsed = provider === "gemini"

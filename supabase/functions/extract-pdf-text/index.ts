@@ -75,7 +75,7 @@ async function extractPdfTextCore(params: {
       provider: 'gemini' as const,
       apiKey: geminiKey,
       apiUrl: '',
-      model: 'gemini-2.5-flash-lite',
+      model: 'gemini-3.5-flash-lite',
       fallback: false,
     };
   } else {

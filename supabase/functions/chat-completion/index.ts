@@ -509,7 +509,7 @@ async function resolveChatProvider(
       return {
         apiKey: geminiKey,
         apiUrl: 'https://generativelanguage.googleapis.com/v1beta/openai/chat/completions',
-        model: map.geminiModel || 'gemini-2.5-flash',
+        model: map.geminiModel || 'gemini-3.5-flash-lite',
         supportsToolCalling: true, isN8n: false, resolvedProvider: 'gemini',
       };
     }

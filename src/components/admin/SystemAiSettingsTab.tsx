@@ -166,7 +166,7 @@ export function SystemAiSettingsTab({ data, onChange }: SystemAiSettingsTabProps
   // Keep in sync with supabase/functions/_shared/ai-config.ts.
   const DEFAULT_FALLBACK_MODEL: Record<SystemAiProvider, { fast: string; reasoning: string; multimodal: string }> = {
     openai: { fast: 'gpt-4.1-mini', reasoning: 'gpt-5.6-luna', multimodal: 'gpt-4.1-mini' },
-    gemini: { fast: 'gemini-2.5-flash', reasoning: 'gemini-2.5-pro', multimodal: 'gemini-2.5-flash' },
+    gemini: { fast: 'gemini-3.5-flash-lite', reasoning: 'gemini-3.5-flash-lite', multimodal: 'gemini-3.5-flash-lite' },
     anthropic: { fast: 'claude-3-5-haiku', reasoning: 'claude-3-5-sonnet', multimodal: 'claude-3-5-sonnet' },
     local: { fast: '', reasoning: '', multimodal: '' },
   };

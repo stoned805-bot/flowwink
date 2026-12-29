@@ -114,7 +114,7 @@ async function transcribeGemini(file: File, language?: string): Promise<string> 
     ? `Transcribe this audio in ${language}. Return only the transcript text, no commentary.`
     : 'Transcribe this audio. Return only the transcript text, no commentary.';
   const res = await fetch(
-    `https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash-exp:generateContent?key=${key}`,
+    `https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent?key=${key}`,
     {
       method: 'POST',
       headers: { 'Content-Type': 'application/json' },

@@ -20,11 +20,20 @@ const OPENAI_MODEL_MIGRATION: Record<string, string> = {
   'gpt-4-turbo': 'gpt-4.1', 'gpt-4': 'gpt-4.1',
 };
 const GEMINI_MODEL_MIGRATION: Record<string, string> = {
-  'gemini-1.5-pro': 'gemini-2.5-pro', 'gemini-1.5-flash': 'gemini-2.5-flash',
-  'gemini-2.0-flash-exp': 'gemini-2.5-flash', 'gemini-pro': 'gemini-2.5-pro',
+  'gemini-3.8-flash': 'gemini-3.5-flash-lite',
+  'gemini-2.5-flash': 'gemini-3.5-flash-lite', 'gemini-2.5-flash-lite': 'gemini-3.5-flash-lite',
+  'gemini-2.5-pro': 'gemini-3.5-flash-lite', 'gemini-2.0-flash': 'gemini-3.5-flash-lite',
+  'gemini-3.5-flash-lite': 'gemini-3.5-flash-lite', 'gemini-3.5-flash-lite': 'gemini-3.5-flash-lite',
+  'gemini-3.5-flash-lite': 'gemini-3.5-flash-lite', 'gemini-2.0-flash': 'gemini-3.5-flash-lite',
+  'gemini-3.5-flash-lite': 'gemini-3.5-flash-lite', 'gemini-3.5-flash-lite': 'gemini-3.5-flash-lite',
+  'gemini-3.5-flash-lite': 'gemini-3.5-flash-lite', 'gemini-2.0-flash': 'gemini-3.5-flash-lite',
+  'gemini-3.5-flash-lite': 'gemini-3.5-flash-lite', 'gemini-3.5-flash-lite': 'gemini-3.5-flash-lite',
+  'gemini-3.5-flash-lite': 'gemini-3.5-flash-lite', 'gemini-2.0-flash': 'gemini-3.5-flash-lite',
+  'gemini-1.5-pro': 'gemini-3.5-flash-lite', 'gemini-1.5-flash': 'gemini-3.5-flash-lite',
+  'gemini-2.0-flash-exp': 'gemini-3.5-flash-lite', 'gemini-pro': 'gemini-3.5-flash-lite',
 };
 function migrateOpenaiModel(m?: string): string { return (m && OPENAI_MODEL_MIGRATION[m]) || m || 'gpt-4.1-mini'; }
-function migrateGeminiModel(m?: string): string { return (m && GEMINI_MODEL_MIGRATION[m]) || m || 'gemini-2.5-flash'; }
+function migrateGeminiModel(m?: string): string { return (m && GEMINI_MODEL_MIGRATION[m]) || m || 'gemini-3.5-flash-lite'; }
 function migrateAnthropicModel(m?: string): string { return m || 'claude-sonnet-4-20250514'; }
 
 export interface ResolvedAiConfig {
@@ -119,7 +128,7 @@ export async function resolveAiConfig(
       apiKey: Deno.env.get('GEMINI_API_KEY')!,
       apiUrl: 'https://generativelanguage.googleapis.com/v1beta/openai/chat/completions',
       model: tier === 'reasoning'
-        ? migrateGeminiModel(cfg.geminiReasoningModel || 'gemini-2.5-pro')
+        ? migrateGeminiModel(cfg.geminiReasoningModel || 'gemini-3.5-flash-lite')
         : migrateGeminiModel(cfg.geminiModel || (cfg as any).model),
       provider: 'gemini',
       fallback: false,
@@ -170,7 +179,7 @@ export async function resolveAiConfig(
     return {
       apiKey: Deno.env.get('GEMINI_API_KEY')!,
       apiUrl: 'https://generativelanguage.googleapis.com/v1beta/openai/chat/completions',
-      model: tier === 'reasoning' ? 'gemini-2.5-pro' : 'gemini-2.5-flash',
+      model: tier === 'reasoning' ? 'gemini-3.5-flash-lite' : 'gemini-3.5-flash-lite',
       provider: 'gemini',
       fallback: !!primary,
     };
@@ -190,7 +199,7 @@ function pickVisionFallback():
     return {
       apiKey: Deno.env.get('GEMINI_API_KEY')!,
       apiUrl: 'https://generativelanguage.googleapis.com/v1beta/openai/chat/completions',
-      model: 'gemini-2.5-flash',
+      model: 'gemini-3.5-flash-lite',
       provider: 'gemini',
     };
   }
