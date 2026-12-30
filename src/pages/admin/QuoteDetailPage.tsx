@@ -485,7 +485,7 @@ export default function QuoteDetailPage() {
   const ask = isWriter ? (
     <AskTab
       subject={`quote ${quote.quote_number} to ${customerName} (quote id ${quote.id})`}
-      intro="Ask FlowPilot about this quote. Your question opens in FlowChat, where it reads the quote, the customer and the deal."
+      intro="Ask Teapot about this quote. Your question opens in FlowChat, where it reads the quote, the customer and the deal."
       suggestions={[
         'Is this price in line with what we usually quote?',
         'Draft a short follow-up to the customer',

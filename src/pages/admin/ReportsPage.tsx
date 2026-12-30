@@ -193,7 +193,7 @@ export default function ReportsPage() {
   const ask = current ? (
     <AskTab
       subject={`the report "${current.title}" (slug ${current.slug})`}
-      intro="Ask FlowPilot about this report. Your question opens in FlowChat, where it reads the report alongside the rest of what it knows."
+      intro="Ask Teapot about this report. Your question opens in FlowChat, where it reads the report alongside the rest of what it knows."
       suggestions={['Summarise this report in three points', 'What should we do about what it shows?', 'What changed since the previous version?']}
     />
   ) : undefined;
@@ -342,7 +342,7 @@ function EmptyList() {
   return (
     <div className="text-left">
       <p className="font-medium text-foreground">No reports yet.</p>
-      <p className="mt-1">Ask FlowPilot or Flowwork for one — "make a report of last month's costs" — or give an external agent the
+      <p className="mt-1">Ask Teapot or Flowwork for one — "make a report of last month's costs" — or give an external agent the
         <code className="mx-1">publish_report</code> skill over MCP.</p>
     </div>
   );

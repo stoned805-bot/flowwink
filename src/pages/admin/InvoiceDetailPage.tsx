@@ -351,7 +351,7 @@ export default function InvoiceDetailPage() {
   const ask = isWriter ? (
     <AskTab
       subject={`invoice ${invoice.invoice_number} to ${customerName} (invoice id ${invoice.id})`}
-      intro="Ask FlowPilot about this invoice. Your question opens in FlowChat, where it reads the invoice, its payments and the customer."
+      intro="Ask Teapot about this invoice. Your question opens in FlowChat, where it reads the invoice, its payments and the customer."
       suggestions={[
         'Has this customer paid on time before?',
         'Draft a friendly payment reminder',

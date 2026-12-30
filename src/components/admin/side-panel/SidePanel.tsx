@@ -340,7 +340,7 @@ function SectionsBody({
   return (
     <>
       <div className="flex items-center gap-1.5">
-        <p className="min-w-0 flex-1 truncate font-sans text-sm font-medium">{asking ? 'Ask FlowPilot' : title}</p>
+        <p className="min-w-0 flex-1 truncate font-sans text-sm font-medium">{asking ? 'Ask Teapot' : title}</p>
         {ask && (
           <button
             type="button"

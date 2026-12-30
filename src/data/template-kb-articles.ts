@@ -1533,7 +1533,7 @@ export const hybridHelpCategories: TemplateKbCategory[] = [
 ];
 
 // =====================================================
-// FlowWink Agency Knowledge Base Articles
+// Teapot Agency Knowledge Base Articles
 // =====================================================
 
 export const agencyKbCategories: TemplateKbCategory[] = [
@@ -1638,7 +1638,7 @@ export const agencyKbCategories: TemplateKbCategory[] = [
         title: 'Is FlowWink Really Free?',
         slug: 'is-it-free',
         question: 'Is FlowWink really free to use?',
-        answer_text: 'Yes, FlowWink is 100% free and open source. You pay only for your infrastructure (VPS hosting, typically €10-50/month for multiple sites). There are no per-site fees, no user limits, no feature gates. The code is MIT licensed, meaning you can use, modify, and distribute it freely.',
+        answer_text: 'Yes, FlowWink is 100% free and open source. You pay only for your infrastructure (VPS hosting, typically $10-50/month for multiple sites). There are no per-site fees, no user limits, no feature gates. The code is MIT licensed, meaning you can use, modify, and distribute it freely.',
         is_featured: true,
         include_in_chat: true,
       },
@@ -1646,7 +1646,7 @@ export const agencyKbCategories: TemplateKbCategory[] = [
         title: 'Infrastructure Costs',
         slug: 'infrastructure-costs',
         question: 'What are the typical infrastructure costs?',
-        answer_text: 'Typical costs: 1) VPS hosting: €10-50/month depending on traffic, 2) Domain names: €10-15/year per client domain, 3) Email sending: Often free tier is sufficient. A €20/month VPS (Hetzner, DigitalOcean) can easily host 20+ client sites. That is €1 per site per month.',
+        answer_text: 'Typical costs: 1) VPS hosting: $10-50/month depending on traffic, 2) Domain names: $10-15/year per client domain, 3) Email sending: Often free tier is sufficient. A $20/month VPS (Hetzner, DigitalOcean) can easily host 20+ client sites. That is $1 per site per month.',
         include_in_chat: true,
       },
       {

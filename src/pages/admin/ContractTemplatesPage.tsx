@@ -479,7 +479,7 @@ export default function ContractTemplatesPage() {
   const ask = current ? (
     <AskTab
       subject={`the contract template "${current.name}" (id ${current.id})`}
-      intro="Ask FlowPilot about this template. Your question opens in FlowChat, where it reads the template and the agreements drafted from it."
+      intro="Ask Teapot about this template. Your question opens in FlowChat, where it reads the template and the agreements drafted from it."
       suggestions={[
         'Which parts apply only to some products?',
         'Which [brackets] does a seller have to decide?',

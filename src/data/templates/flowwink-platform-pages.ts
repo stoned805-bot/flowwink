@@ -66,7 +66,7 @@ function processPage(p: ProcessPageInput): TemplatePage {
           contentAlignment: 'center',
           titleAnimation: 'fade-in',
           primaryButton: { text: 'All processes', url: '/processes' },
-          secondaryButton: { text: 'Ask FlowPilot', url: `#${p.slug}-chat` },
+          secondaryButton: { text: 'Ask Teapot', url: `#${p.slug}-chat` },
         },
       },
       {
@@ -425,7 +425,7 @@ const mcpPage: TemplatePage = {
         overlayOpacity: 65,
         titleAnimation: 'fade-in',
         primaryButton: { text: 'Read the docs', url: '/docs' },
-        secondaryButton: { text: 'Ask FlowPilot', url: '#mcp-chat' },
+        secondaryButton: { text: 'Ask Teapot', url: '#mcp-chat' },
       },
     },
     { id: 'mcp-divider', type: 'section-divider', data: { shape: 'wave', height: 'md' } },

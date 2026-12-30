@@ -112,7 +112,7 @@ export default function DocumentDetailPage() {
   const ask = isWriter ? (
     <AskTab
       subject={`the document "${doc.title}" (document id ${doc.id})`}
-      intro="Ask FlowPilot about this document. Your question opens in FlowChat, where it reads what the document holds."
+      intro="Ask Teapot about this document. Your question opens in FlowChat, where it reads what the document holds."
       suggestions={[
         'Summarise this document',
         'What dates, amounts and obligations does it state?',

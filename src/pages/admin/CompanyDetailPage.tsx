@@ -342,7 +342,7 @@ export default function CompanyDetailPage() {
   const ask = isWriter ? (
     <AskTab
       subject={`the company "${company.name}" (company id ${company.id})`}
-      intro="Ask FlowPilot about this company. Your question opens in FlowChat, where it reads the contacts, deals and research."
+      intro="Ask Teapot about this company. Your question opens in FlowChat, where it reads the contacts, deals and research."
       suggestions={[
         'Summarise where we stand with this company',
         'Who should we talk to next, and why?',

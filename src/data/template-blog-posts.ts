@@ -544,11 +544,11 @@ export const flowwinkBlogPosts: TemplateBlogPost[] = [
           h2('The Cost Equation'),
           p('Replace four SaaS subscriptions with one self-hosted platform:'),
           ul(
-            'WordPress + plugins: €200-500/month',
-            'Intercom or Drift: €100-300/month',
-            'HubSpot CRM: €100-800/month',
-            'Mailchimp or ConvertKit: €50-200/month',
-            'Total: €450-1,800/month → FlowWink on a €20/month VPS'
+            'WordPress + plugins: $200-500/month',
+            'Intercom or Drift: $100-300/month',
+            'HubSpot CRM: $100-800/month',
+            'Mailchimp or ConvertKit: $50-200/month',
+            'Total: $450-1,800/month → FlowWink on a $20/month VPS'
           ),
           h2('Migration Is Simpler Than You Think'),
           p('Start by deploying FlowWink alongside your existing stack. Let FlowPilot handle one channel first — typically content or chat. As confidence grows, consolidate. Within 90 days, you can run everything from a single agent.'),
@@ -825,7 +825,7 @@ export const flowwinkBlogPosts: TemplateBlogPost[] = [
       createTextBlock({
         type: 'doc',
         content: [
-          p('The narrative that AI requires massive cloud infrastructure is outdated. In 2025, a €500 GPU can run models that generate production-quality content, qualify leads, and hold nuanced customer conversations — all without a single byte leaving your network.'),
+          p('The narrative that AI requires massive cloud infrastructure is outdated. In 2025, a $500 GPU can run models that generate production-quality content, qualify leads, and hold nuanced customer conversations — all without a single byte leaving your network.'),
           h2('The Local AI Landscape in 2025'),
           p('The open-source AI ecosystem has matured dramatically:'),
           ul(
@@ -940,7 +940,7 @@ export const agencyBlogPosts: TemplateBlogPost[] = [
   {
     title: 'The Hidden Cost of Webflow for Agencies',
     slug: 'hidden-cost-webflow-agencies-switching-self-hosted',
-    excerpt: 'Webflow charges €20-200 per client site. For agencies managing 20+ sites, that adds up fast. Here is a better way.',
+    excerpt: 'Webflow charges $20-200 per client site. For agencies managing 20+ sites, that adds up fast. Here is a better way.',
     featured_image: '/templates/blog/dashboard-costs.jpg',
     featured_image_alt: 'Dashboard showing cost savings',
     is_featured: true,
@@ -950,17 +950,17 @@ export const agencyBlogPosts: TemplateBlogPost[] = [
         content: [
           p('Web agencies are facing a profitability crisis. SaaS tools that promise to save time are quietly eating into margins with per-client fees that compound as you grow.'),
           h2('The Math That Matters'),
-          p('Let us do the math. A mid-tier Webflow CMS plan costs around €40 per site per month. Managing 20 client sites means €800 monthly just for the CMS platform—before hosting, before your time, before anything else.'),
+          p('Let us do the math. A mid-tier Webflow CMS plan costs around $40 per site per month. Managing 20 client sites means $800 monthly just for the CMS platform—before hosting, before your time, before anything else.'),
           ul(
-            '20 sites × €40/month = €9,600/year in platform fees alone',
+            '20 sites × $40/month = $9,600/year in platform fees alone',
             'That is revenue going to Webflow instead of your agency',
             'And the costs only grow as you add more clients'
           ),
           h2('The Self-Hosted Alternative'),
-          p('With an autonomous platform like FlowWink, you pay for infrastructure, not per-site licenses. A €20/month VPS can host dozens of client sites — each one operated by FlowPilot. The math becomes dramatically different:'),
+          p('With an autonomous platform like FlowWink, you pay for infrastructure, not per-site licenses. A $20/month VPS can host dozens of client sites — each one operated by FlowPilot. The math becomes dramatically different:'),
           ul(
-            '20 sites on €20/month VPS = €240/year total',
-            'Savings: €9,360/year that stays in your pocket',
+            '20 sites on $20/month VPS = $240/year total',
+            'Savings: $9,360/year that stays in your pocket',
             'No per-client fees, ever'
           ),
           h2('But What About the Work?'),
@@ -972,7 +972,7 @@ export const agencyBlogPosts: TemplateBlogPost[] = [
         ],
       }),
     ],
-    meta: { description: 'Understand the true cost of Webflow for agencies and how self-hosted alternatives like FlowWink can save €10,000+ annually while providing more control.' },
+    meta: { description: 'Understand the true cost of Webflow for agencies and how self-hosted alternatives like FlowWink can save $10,000+ annually while providing more control.' },
   },
   {
     title: 'How to Price Client Websites for Recurring Revenue',
@@ -998,7 +998,7 @@ export const agencyBlogPosts: TemplateBlogPost[] = [
             'Performance optimization',
             'Basic analytics reporting'
           ),
-          p('Typical range: €99-499/month depending on complexity.'),
+          p('Typical range: $99-499/month depending on complexity.'),
           h3('3. Additional Services (Variable)'),
           p('Beyond the base management, offer add-ons:'),
           ul(
@@ -1008,9 +1008,9 @@ export const agencyBlogPosts: TemplateBlogPost[] = [
             'Marketing campaign support'
           ),
           h2('The Math That Works'),
-          p('Example: 20 clients at €199/month average = €3,980 monthly recurring revenue. That is nearly €48,000 per year in predictable income, before any project work.'),
+          p('Example: 20 clients at $199/month average = $3,980 monthly recurring revenue. That is nearly $48,000 per year in predictable income, before any project work.'),
           h2('How Self-Hosting Enables Better Margins'),
-          p('The key to profitable recurring revenue is low delivery costs. When you self-host, your actual cost per client site drops to near-zero. The €199/month is almost pure margin.'),
+          p('The key to profitable recurring revenue is low delivery costs. When you self-host, your actual cost per client site drops to near-zero. The $199/month is almost pure margin.'),
           h2('Selling the Value'),
           p('Clients understand ongoing value when you frame it right. They are not paying for "hosting"—they are paying for a maintained, secure, high-performing website that just works.'),
         ],

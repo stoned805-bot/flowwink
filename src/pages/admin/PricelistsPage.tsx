@@ -67,7 +67,7 @@ export default function PricelistsPage() {
               <div className="text-center py-12">
                 <p className="text-muted-foreground">No pricelists yet.</p>
                 <p className="text-sm text-muted-foreground mt-2">
-                  Ask FlowPilot: <em>"Create a 10% discount pricelist for Acme AB valid through Q3"</em>
+                  Ask Teapot: <em>"Create a 10% discount pricelist for Acme AB valid through Q3"</em>
                 </p>
               </div>
             ) : (

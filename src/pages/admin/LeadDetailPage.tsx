@@ -550,7 +550,7 @@ export default function LeadDetailPage() {
   const ask = isWriter ? (
         <AskTab
           subject={`the contact "${displayName}" (lead id ${lead.id})`}
-          intro="Ask FlowPilot about this contact. Your question opens in FlowChat, where it reads the activity log, deals and emails."
+          intro="Ask Teapot about this contact. Your question opens in FlowChat, where it reads the activity log, deals and emails."
           suggestions={[
             'Summarise where we stand with this contact',
             'What should the next step be, and why?',

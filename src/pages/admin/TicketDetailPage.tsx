@@ -304,7 +304,7 @@ export default function TicketDetailPage() {
   const ask = isWriter ? (
     <AskTab
       subject={`the support case ${number} "${ticket.subject}" (ticket id ${ticket.id})`}
-      intro="Ask FlowPilot about this case. Your question opens in FlowChat, where it reads the conversation, the customer and the knowledge base."
+      intro="Ask Teapot about this case. Your question opens in FlowChat, where it reads the conversation, the customer and the knowledge base."
       suggestions={[
         'Draft a reply to the customer',
         'Summarise the case so far',

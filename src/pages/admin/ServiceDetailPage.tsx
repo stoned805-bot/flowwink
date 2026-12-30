@@ -290,7 +290,7 @@ export default function ServiceDetailPage() {
   const ask = isWriter ? (
     <AskTab
       subject={`the service ${sub.id} — ${name} for ${customer}`}
-      intro="Ask FlowPilot about this service. Your question opens in FlowChat, where it reads the service, its agreement and its invoices."
+      intro="Ask Teapot about this service. Your question opens in FlowChat, where it reads the service, its agreement and its invoices."
       suggestions={[
         'Is this customer paying on time?',
         'What happens when the commitment ends?',

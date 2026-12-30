@@ -7,7 +7,7 @@ import { expensesModule } from '@/lib/modules/expenses-module';
  * The expense talks currency and knows its purchase order.
  *
  * Until 2026-10-07 book_expense_report summed amount_cents straight into the ledger
- * (100 EUR booked as 100 kr; expenses.exchange_rate was set by nothing), and an
+ * ($100 booked as 100 kr; expenses.exchange_rate was set by nothing), and an
  * expense that paid for an order left the order's remaining value untouched, so the
  * vendor's invoice for the same delivery matched "0 % variance" once more. These
  * guards keep the conversion strict (no silent 1:1) and the claim on ONE reader.

@@ -140,7 +140,7 @@ describe("normalizeBlockData — field normalization", () => {
       data: {
         items: [
           { question: "What is this?", answer: "This is the answer." },
-          { question: "How much?",     answer: "€49/month." },
+          { question: "How much?",     answer: "$49/month." },
         ],
       },
     };
@@ -235,17 +235,17 @@ describe("normalizeBlockData — field normalization", () => {
       data: {
         columns: [{ id: "col1", header: "Product" }, { id: "col2", header: "Price" }],
         rows: [
-          { Product: "Widget", Price: "€10" },
-          { col1: "Gadget", col2: "€25" },
+          { Product: "Widget", Price: "$10" },
+          { col1: "Gadget", col2: "$25" },
         ],
       },
     };
     normalizeBlockData(block);
     const rows = (block.data as any).rows;
     expect(rows[0].col1).toBe("Widget");
-    expect(rows[0].col2).toBe("€10");
+    expect(rows[0].col2).toBe("$10");
     expect(rows[1].col1).toBe("Gadget");
-    expect(rows[1].col2).toBe("€25");
+    expect(rows[1].col2).toBe("$25");
   });
 
   it("normalizes table rows from array format to object format", () => {
@@ -713,7 +713,7 @@ describe("normalizeBlocks — full pipeline", () => {
         data: {
           items: [
             { question: "How does it work?", answer: "Connect your systems." },
-            { question: "What is the price?", answer: "€49/month." },
+            { question: "What is the price?", answer: "$49/month." },
           ],
         },
       },

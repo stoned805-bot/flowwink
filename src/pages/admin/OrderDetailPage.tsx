@@ -305,7 +305,7 @@ export default function OrderDetailPage() {
   const ask = isWriter ? (
     <AskTab
       subject={`the order ${number} (order id ${order.id}) from ${order.customer_name || order.customer_email}`}
-      intro="Ask FlowPilot about this order. Your question opens in FlowChat, where it reads the order, the customer and the stock."
+      intro="Ask Teapot about this order. Your question opens in FlowChat, where it reads the order, the customer and the stock."
       suggestions={[
         'What is left before this order is delivered?',
         'Summarise this customer’s orders',

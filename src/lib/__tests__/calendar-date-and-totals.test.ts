@@ -35,11 +35,11 @@ describe('currency-totals — amounts in different currencies never add', () => 
       (r) => r.v,
       (r) => r.c,
     );
-    expect(Object.fromEntries(t)).toEqual({ SEK: 150000, EUR: 30000 });
-    expect(formatTotals(t, fmt)).toBe('1500 SEK + 300 EUR');
+    expect(Object.fromEntries(t)).toEqual({ SEK: $150000,: 30000 });
+    expect(formatTotals(t, fmt)).toBe('1500 SEK + $300');
   });
   it('prints the home currency first and zero when empty', () => {
-    expect(formatTotals(new Map([['EUR', 100], ['SEK', 200]]), fmt)).toBe('2 SEK + 1 EUR');
+    expect(formatTotals(new Map([['EUR', 100], ['SEK', 200]]), fmt)).toBe('2 SEK + $1');
     expect(formatTotals(new Map(), fmt)).toBe('0 SEK');
   });
   it('merges per-row totals', () => {

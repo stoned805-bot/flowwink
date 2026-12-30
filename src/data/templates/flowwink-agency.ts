@@ -1,5 +1,5 @@
 /**
- * FlowWink Agency Template - Agency/Consultant
+ * Teapot Agency Template - Agency/Consultant
  * 
  * Agency-focused template for web agencies and consultants.
  * Features ROI calculator, competitor comparisons, and white-label positioning.
@@ -15,7 +15,7 @@ const flowwinkAgencyPages: TemplatePage[] = [
     menu_order: 1,
     showInMenu: true,
     meta: {
-      seoTitle: 'FlowWink Agency — Digital Solutions That Drive Results',
+      seoTitle: 'Teapot Agency — Digital Solutions That Drive Results',
       description: 'FlowWink for agencies - One platform, unlimited client sites, zero SaaS fees. Build faster, charge more, own everything.',
       showTitle: false,
       titleAlignment: 'center',
@@ -25,7 +25,7 @@ const flowwinkAgencyPages: TemplatePage[] = [
         id: 'announcement-agency',
         type: 'announcement-bar',
         data: {
-          message: '💰 Calculate your savings: agencies save €10,000+/year switching from Webflow',
+          message: '💰 Calculate your savings: agencies save $10,000+/year switching from Webflow',
           linkText: 'See ROI Calculator',
           linkUrl: '/roi-calculator',
           variant: 'gradient',
@@ -51,7 +51,7 @@ const flowwinkAgencyPages: TemplatePage[] = [
           overlayOpacity: 50,
           titleAnimation: 'slide-up',
           showScrollIndicator: true,
-          primaryButton: { text: 'Ask FlowPilot', url: '#chat-launcher-home' },
+          primaryButton: { text: 'Ask Teapot', url: '#chat-launcher-home' },
           secondaryButton: { text: 'Calculate Your Savings', url: '/roi-calculator' },
         },
       },
@@ -69,10 +69,10 @@ const flowwinkAgencyPages: TemplatePage[] = [
         data: {
           title: '',
           stats: [
-            { value: '€500+', label: 'Saved per Client/Year', icon: 'PiggyBank' },
+            { value: '$500+', label: 'Saved per Client/Year', icon: 'PiggyBank' },
             { value: '5 min', label: 'Deploy Time', icon: 'Zap' },
             { value: '∞', label: 'Client Sites', icon: 'Layers' },
-            { value: '€0', label: 'Platform Fees', icon: 'Ban' },
+            { value: '$0', label: 'Platform Fees', icon: 'Ban' },
           ],
         },
       },
@@ -106,8 +106,8 @@ const flowwinkAgencyPages: TemplatePage[] = [
             content: [
               { type: 'paragraph', content: [{ type: 'text', text: 'Every tool you use charges per client. As you grow, your margins shrink.' }] },
               { type: 'bulletList', content: [
-                { type: 'listItem', content: [{ type: 'paragraph', content: [{ type: 'text', text: 'Webflow: €20-200 per site per month' }] }] },
-                { type: 'listItem', content: [{ type: 'paragraph', content: [{ type: 'text', text: 'Contentful: €300+ per month' }] }] },
+                { type: 'listItem', content: [{ type: 'paragraph', content: [{ type: 'text', text: 'Webflow: $20-200 per site per month' }] }] },
+                { type: 'listItem', content: [{ type: 'paragraph', content: [{ type: 'text', text: 'Contentful: $300+ per month' }] }] },
                 { type: 'listItem', content: [{ type: 'paragraph', content: [{ type: 'text', text: 'WordPress: Plugin chaos and security nightmares' }] }] },
                 { type: 'listItem', content: [{ type: 'paragraph', content: [{ type: 'text', text: 'Tool sprawl: Different platforms, different logins, different workflows' }] }] },
               ]},
@@ -132,7 +132,7 @@ const flowwinkAgencyPages: TemplatePage[] = [
             content: [
               { type: 'paragraph', content: [{ type: 'text', text: 'Self-host one platform, deploy unlimited client sites. Your infrastructure, your rules, your profits.' }] },
               { type: 'bulletList', content: [
-                { type: 'listItem', content: [{ type: 'paragraph', content: [{ type: 'text', text: 'One €20/month VPS hosts 20+ client sites' }] }] },
+                { type: 'listItem', content: [{ type: 'paragraph', content: [{ type: 'text', text: 'One $20/month VPS hosts 20+ client sites' }] }] },
                 { type: 'listItem', content: [{ type: 'paragraph', content: [{ type: 'text', text: 'Same modern editor, same workflow for every client' }] }] },
                 { type: 'listItem', content: [{ type: 'paragraph', content: [{ type: 'text', text: 'Full white-label: your brand, not ours' }] }] },
                 { type: 'listItem', content: [{ type: 'paragraph', content: [{ type: 'text', text: 'Built-in blog, forms, newsletter, CRM, AI chat' }] }] },
@@ -173,7 +173,7 @@ const flowwinkAgencyPages: TemplatePage[] = [
             { id: 'p4', name: 'WordPress' },
           ],
           features: [
-            { id: 'f1', name: 'Monthly Cost (20 sites)', values: ['~€20', '€400-4000', '€300-600', '€100-500'] },
+            { id: 'f1', name: 'Monthly Cost (20 sites)', values: ['~$20', '$400-4000', '$300-600', '$100-500'] },
             { id: 'f2', name: 'Unlimited Sites', values: [true, false, false, true] },
             { id: 'f3', name: 'White-Label', values: [true, false, false, true] },
             { id: 'f4', name: 'Visual Editor', values: [true, true, true, false] },
@@ -194,7 +194,7 @@ const flowwinkAgencyPages: TemplatePage[] = [
         data: {
           title: 'What Agencies Say',
           testimonials: [
-            { id: 't1', content: 'We manage 40 client sites on a €20/month VPS. That is €0.50 per site. Try doing that with Webflow.', author: 'Marcus Lindberg', role: 'Founder', company: 'Nordic Digital Agency', rating: 5 },
+            { id: 't1', content: 'We manage 40 client sites on a $20/month VPS. That is $0.50 per site. Try doing that with Webflow.', author: 'Marcus Lindberg', role: 'Founder', company: 'Nordic Digital Agency', rating: 5 },
             { id: 't2', content: 'The approval workflow means clients cannot break their sites. That alone saves us hours of support every week.', author: 'Sarah Chen', role: 'Creative Director', company: 'Chen & Partners', rating: 5 },
             { id: 't3', content: 'Switched 12 clients from Squarespace. They love the simpler admin, we love the better margins.', author: 'Johan Eriksson', role: 'Agency Owner', company: 'Eriksson Web', rating: 5 },
           ],
@@ -245,7 +245,7 @@ const flowwinkAgencyPages: TemplatePage[] = [
         data: {
           title: 'Agency FAQ',
           items: [
-            { question: 'How much can I really save?', answer: { type: 'doc', content: [{ type: 'paragraph', content: [{ type: 'text', text: 'A single €20/month VPS can host 20-50 client sites. Compare that to €20-200 per site per month with Webflow or Squarespace. Most agencies see 90%+ cost reduction.' }] }] } },
+            { question: 'How much can I really save?', answer: { type: 'doc', content: [{ type: 'paragraph', content: [{ type: 'text', text: 'A single $20/month VPS can host 20-50 client sites. Compare that to $20-200 per site per month with Webflow or Squarespace. Most agencies see 90%+ cost reduction.' }] }] } },
             { question: 'Is it really white-label?', answer: { type: 'doc', content: [{ type: 'paragraph', content: [{ type: 'text', text: 'Yes! FlowWink runs on your domain with your branding. Your clients never see "FlowWink" anywhere. Custom logos, colors, and even custom email domains.' }] }] } },
             { question: 'How long does setup take?', answer: { type: 'doc', content: [{ type: 'paragraph', content: [{ type: 'text', text: 'From zero to production in 5 minutes with Docker. Clone the repo, run docker-compose, and you\'re live. Prefer not to run a server? Use your own Supabase and Vercel projects instead.' }] }] } },
             { question: 'What about client support?', answer: { type: 'doc', content: [{ type: 'paragraph', content: [{ type: 'text', text: 'FlowWink is designed for non-technical users. The admin interface is clean and intuitive. Built-in AI chat can also help your clients with common questions automatically.' }] }] } },
@@ -274,7 +274,7 @@ const flowwinkAgencyPages: TemplatePage[] = [
     menu_order: 2,
     showInMenu: true,
     meta: {
-      seoTitle: 'ROI Calculator — See Your Savings | FlowWink Agency',
+      seoTitle: 'ROI Calculator — See Your Savings | Teapot Agency',
       description: 'Calculate how much your agency can save by switching to FlowWink. Compare costs vs Webflow, Squarespace, and other platforms.',
       showTitle: false,
       titleAlignment: 'center',
@@ -298,9 +298,9 @@ const flowwinkAgencyPages: TemplatePage[] = [
         data: {
           title: 'Example: 20 Client Sites',
           stats: [
-            { value: '€24,000', label: 'Webflow Annual Cost', icon: 'TrendingDown' },
-            { value: '€240', label: 'FlowWink Annual Cost', icon: 'TrendingUp' },
-            { value: '€23,760', label: 'Your Annual Savings', icon: 'PiggyBank' },
+            { value: '$24,000', label: 'Webflow Annual Cost', icon: 'TrendingDown' },
+            { value: '$240', label: 'FlowWink Annual Cost', icon: 'TrendingUp' },
+            { value: '$23,760', label: 'Your Annual Savings', icon: 'PiggyBank' },
             { value: '99%', label: 'Cost Reduction', icon: 'Percent' },
           ],
         },
@@ -319,11 +319,11 @@ const flowwinkAgencyPages: TemplatePage[] = [
             { id: 'savings', header: 'Savings vs FlowWink', align: 'right' },
           ],
           rows: [
-            { platform: 'FlowWink (self-hosted)', monthly: '~€1', annual: '€240', savings: '—' },
-            { platform: 'Webflow CMS', monthly: '€40-100', annual: '€9,600-24,000', savings: '€9,360-23,760' },
-            { platform: 'Squarespace', monthly: '€15-25', annual: '€3,600-6,000', savings: '€3,360-5,760' },
-            { platform: 'Contentful', monthly: '€15-300+', annual: '€3,600-72,000', savings: '€3,360-71,760' },
-            { platform: 'Duda', monthly: '€20-50', annual: '€4,800-12,000', savings: '€4,560-11,760' },
+            { platform: 'FlowWink (self-hosted)', monthly: '~$1', annual: '$240', savings: '—' },
+            { platform: 'Webflow CMS', monthly: '$40-100', annual: '$9,600-24,000', savings: '$9,360-23,760' },
+            { platform: 'Squarespace', monthly: '$15-25', annual: '$3,600-6,000', savings: '$3,360-5,760' },
+            { platform: 'Contentful', monthly: '$15-300+', annual: '$3,600-72,000', savings: '$3,360-71,760' },
+            { platform: 'Duda', monthly: '$20-50', annual: '$4,800-12,000', savings: '$4,560-11,760' },
           ],
           variant: 'striped',
           size: 'md',
@@ -341,14 +341,14 @@ const flowwinkAgencyPages: TemplatePage[] = [
           content: {
             type: 'doc',
             content: [
-              { type: 'paragraph', content: [{ type: 'text', text: 'A single €20/month VPS from Hetzner, DigitalOcean, or similar can comfortably host 20-50 client sites.' }] },
+              { type: 'paragraph', content: [{ type: 'text', text: 'A single $20/month VPS from Hetzner, DigitalOcean, or similar can comfortably host 20-50 client sites.' }] },
               { type: 'bulletList', content: [
                 { type: 'listItem', content: [{ type: 'paragraph', content: [{ type: 'text', text: 'Docker containers for easy management' }] }] },
                 { type: 'listItem', content: [{ type: 'paragraph', content: [{ type: 'text', text: 'Automatic SSL with Caddy or Traefik' }] }] },
                 { type: 'listItem', content: [{ type: 'paragraph', content: [{ type: 'text', text: 'One-click deployments with Coolify' }] }] },
                 { type: 'listItem', content: [{ type: 'paragraph', content: [{ type: 'text', text: 'Scale up only when you need to' }] }] },
               ]},
-              { type: 'paragraph', content: [{ type: 'text', text: 'Even with a premium VPS at €50/month, you are paying €2.50 per site—not €40.' }] },
+              { type: 'paragraph', content: [{ type: 'text', text: 'Even with a premium VPS at $50/month, you are paying $2.50 per site—not $40.' }] },
             ],
           },
           imageSrc: '/templates/blog/server-infrastructure.jpg',
@@ -364,8 +364,8 @@ const flowwinkAgencyPages: TemplatePage[] = [
         data: {
           title: 'Common Questions',
           items: [
-            { question: 'What do I need to self-host?', answer: { type: 'doc', content: [{ type: 'paragraph', content: [{ type: 'text', text: 'A VPS with Docker installed. We recommend starting with a €10-20/month server from Hetzner, DigitalOcean, or Vultr. The setup takes about 5 minutes with our Docker image.' }] }] } },
-            { question: 'Can I charge clients monthly?', answer: { type: 'doc', content: [{ type: 'paragraph', content: [{ type: 'text', text: 'Absolutely! Most agencies charge €99-299/month for website management. Since your actual costs are near-zero, this becomes almost pure profit.' }] }] } },
+            { question: 'What do I need to self-host?', answer: { type: 'doc', content: [{ type: 'paragraph', content: [{ type: 'text', text: 'A VPS with Docker installed. We recommend starting with a $10-20/month server from Hetzner, DigitalOcean, or Vultr. The setup takes about 5 minutes with our Docker image.' }] }] } },
+            { question: 'Can I charge clients monthly?', answer: { type: 'doc', content: [{ type: 'paragraph', content: [{ type: 'text', text: 'Absolutely! Most agencies charge $99-299/month for website management. Since your actual costs are near-zero, this becomes almost pure profit.' }] }] } },
             { question: 'What about support?', answer: { type: 'doc', content: [{ type: 'paragraph', content: [{ type: 'text', text: 'FlowWink includes documentation and community support. Questions and bug reports go to GitHub, where fixes land for everyone. Most agencies find the platform straightforward to run.' }] }] } },
             { question: 'How does FlowPilot help agencies?', answer: { type: 'doc', content: [{ type: 'paragraph', content: [{ type: 'text', text: 'FlowPilot is an autonomous AI agent that operates your clients\' websites — writing content, qualifying leads, sending campaigns, and managing bookings. You set objectives per client, FlowPilot executes. Plus the full Content API is available for custom React/Vue apps when clients need it.' }] }] } },
           ],
@@ -392,7 +392,7 @@ const flowwinkAgencyPages: TemplatePage[] = [
     menu_order: 3,
     showInMenu: true,
     meta: {
-      seoTitle: 'How It Works — From Setup to Scale | FlowWink Agency',
+      seoTitle: 'How It Works — From Setup to Scale | Teapot Agency',
       description: 'Learn how FlowWink works for agencies. From deployment to client handoff in 5 minutes.',
       showTitle: false,
       titleAlignment: 'center',
@@ -501,7 +501,7 @@ const flowwinkAgencyPages: TemplatePage[] = [
     menu_order: 4,
     showInMenu: true,
     meta: {
-      seoTitle: 'Features — Complete Agency Toolkit | FlowWink Agency',
+      seoTitle: 'Features — Complete Agency Toolkit | Teapot Agency',
       description: 'FlowWink features for agencies - Visual editor, Content API, autonomous AI agent, blog, forms, CRM, and more.',
       showTitle: false,
       titleAlignment: 'center',
@@ -600,7 +600,7 @@ const flowwinkAgencyPages: TemplatePage[] = [
     menu_order: 5,
     showInMenu: true,
     meta: {
-      seoTitle: 'Pricing — Simple, Transparent Plans | FlowWink Agency',
+      seoTitle: 'Pricing — Simple, Transparent Plans | Teapot Agency',
       description: 'FlowWink for agencies is free and open source. Run it on your own infrastructure — no subscription, no per-site fees.',
       showTitle: false,
       titleAlignment: 'center',
@@ -681,7 +681,7 @@ const flowwinkAgencyPages: TemplatePage[] = [
     menu_order: 6,
     showInMenu: true,
     meta: {
-      seoTitle: 'Contact — Start Your Project | FlowWink Agency',
+      seoTitle: 'Contact — Start Your Project | Teapot Agency',
       description: 'Contact the FlowWink team - demos, partnerships, and support for agencies.',
       showTitle: false,
       titleAlignment: 'center',
@@ -752,7 +752,7 @@ const flowwinkAgencyPages: TemplatePage[] = [
 export const flowwinkAgencyTemplate: StarterTemplate = {
   id: 'flowwink-agency',
   accountingLocale: 'se-bas2024',
-  name: 'FlowWink Agency',
+  name: 'Teapot Agency',
   description: 'Agency-focused template for web agencies and consultants. Features ROI calculator, competitor comparisons, and white-label positioning.',
   category: 'platform',
   icon: 'Building2',
@@ -765,7 +765,7 @@ export const flowwinkAgencyTemplate: StarterTemplate = {
   requiredModules: ['chat', 'blog', 'newsletter', 'forms', 'knowledgeBase'],
   branding: {
     logo: '',
-    organizationName: 'FlowWink Agency',
+    organizationName: 'Teapot Agency',
     brandTagline: 'One Platform. Unlimited Clients.',
     primaryColor: '262 80% 50%',
     accentColor: '280 70% 50%',
@@ -790,7 +790,7 @@ Key points to emphasize:
 4. Unified workflow across all clients
 5. Both visual editing AND headless API
 
-When discussing pricing, highlight ROI compared to Webflow (€20-200/site/mo), Squarespace (€15-50/site/mo), and Contentful (€300+/mo).
+When discussing pricing, highlight ROI compared to Webflow ($20-200/site/mo), Squarespace ($15-50/site/mo), and Contentful ($300+/mo).
 `,
     suggestedPrompts: [
       'How much can I save vs Webflow?',
@@ -828,7 +828,7 @@ When discussing pricing, highlight ROI compared to Webflow (€20-200/site/mo), 
     ],
   },
   seoSettings: {
-    siteTitle: 'FlowWink Agency',
+    siteTitle: 'Teapot Agency',
     titleTemplate: '%s | FlowWink for Agencies',
     defaultDescription: 'FlowWink for agencies - One platform, unlimited client sites, zero SaaS fees. Free and open source.',
     robotsIndex: true,
@@ -836,7 +836,7 @@ When discussing pricing, highlight ROI compared to Webflow (€20-200/site/mo), 
   },
   aeoSettings: {
     enabled: true,
-    organizationName: 'FlowWink Agency',
+    organizationName: 'Teapot Agency',
     shortDescription: 'One platform, unlimited client sites, zero SaaS fees. Free and open source.',
     schemaOrgEnabled: true,
     schemaOrgType: 'Organization',

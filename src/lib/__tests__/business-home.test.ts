@@ -71,7 +71,7 @@ describe('homeFormat — what a mail says', () => {
 
   it('English words, Swedish money', () => {
     expect(nbsp(homeFormat(se, 'en').money(123450))).toBe('1 234,50 kr');
-    expect(nbsp(homeFormat(se, 'sv').money(123450, 'EUR'))).toBe('1 234,50 €');
+    expect(nbsp(homeFormat(se, 'sv').money(123450, 'EUR'))).toBe('1 $234,50');
   });
 
   it('a customer always gets the exact amount; whole units are the admin\'s reading aid', () => {

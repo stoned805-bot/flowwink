@@ -7,7 +7,7 @@ import { winAnsi } from '../../../supabase/functions/_shared/invoices/winansi';
  */
 describe('text the invoice PDF can draw', () => {
   it('leaves what the font carries untouched', () => {
-    for (const s of ['Rådgivning, 2 dagar à 1 000,00 kr', 'Müller & Søn — “offert” … 10 € ™', 'Línea 1\nLínea 2']) {
+    for (const s of ['Rådgivning, 2 dagar à 1 000,00 kr', 'Müller & Søn — “offert” … $10 ™', 'Línea 1\nLínea 2']) {
       expect(winAnsi(s)).toBe(s);
     }
   });

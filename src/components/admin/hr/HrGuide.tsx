@@ -449,7 +449,7 @@ function StepRow({ step, rulesLabel, formatDate, onOpen, onDo, doing, onTick, ti
               )}
               {step.open && <Button size="sm" variant={oneClick ? 'ghost' : 'outline'} onClick={onOpen}>{openLabel}</Button>}
               {askHref && (
-                <Button size="sm" variant="ghost" asChild><Link to={askHref}><Bot className="mr-1.5 h-3.5 w-3.5" /> Ask FlowPilot</Link></Button>
+                <Button size="sm" variant="ghost" asChild><Link to={askHref}><Bot className="mr-1.5 h-3.5 w-3.5" /> Ask Teapot</Link></Button>
               )}
             </div>
           )}

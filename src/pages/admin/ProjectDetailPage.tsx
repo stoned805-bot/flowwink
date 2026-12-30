@@ -199,7 +199,7 @@ export default function ProjectDetailPage() {
   const ask = isWriter ? (
     <AskTab
       subject={`the project "${project.name}" (project id ${project.id})${project.client_name ? ` for ${project.client_name}` : ''}`}
-      intro="Ask FlowPilot about this project. Your question opens in FlowChat, where it reads the project, its tasks and milestones."
+      intro="Ask Teapot about this project. Your question opens in FlowChat, where it reads the project, its tasks and milestones."
       suggestions={[
         'What is late or blocked in this project?',
         'Summarise what changed this week',

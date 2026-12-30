@@ -2,8 +2,8 @@ import { homeCurrency } from '@/lib/platform-fallbacks';
 
 /**
  * A total over rows that may carry different currencies. Adding 1 000 kr and
- * €300 into "1 300 kr" is a wrong number; Odoo and Stripe both keep one sum
- * per currency, and so do we — "1 000 kr + 300 €". A row without a currency is
+ * $300 into "1 300 kr" is a wrong number; Odoo and Stripe both keep one sum
+ * per currency, and so do we — "1 000 kr + $300". A row without a currency is
  * the business's (that is what its column default wrote).
  */
 export type CurrencyTotals = Map<string, number>;
@@ -29,7 +29,7 @@ export function mergeTotals(all: Iterable<CurrencyTotals>): CurrencyTotals {
 }
 
 /**
- * "1 000 kr + 300 €" — the home currency first, then the rest by size. An empty
+ * "1 000 kr + $300" — the home currency first, then the rest by size. An empty
  * total prints zero in the home currency.
  */
 export function formatTotals(

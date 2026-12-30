@@ -319,7 +319,7 @@ export default function DealDetailPage() {
   const ask = isWriter ? (
     <AskTab
       subject={`the deal "${title}" (deal id ${deal.id})`}
-      intro="Ask FlowPilot about this deal. Your question opens in FlowChat, where it reads the deal, its quotes, tasks and the contact's history."
+      intro="Ask Teapot about this deal. Your question opens in FlowChat, where it reads the deal, its quotes, tasks and the contact's history."
       suggestions={[
         'Summarise where this deal stands',
         'What is the next step to close it, and why?',

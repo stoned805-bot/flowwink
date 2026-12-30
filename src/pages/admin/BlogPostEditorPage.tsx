@@ -511,7 +511,7 @@ export default function BlogPostEditorPage() {
   const ask = isWriter && !isNew ? (
     <AskTab
       subject={`the blog post "${title}" (slug ${slug})`}
-      intro="Ask FlowPilot about this post. Your question opens in FlowChat, where it reads the post, the site and the editorial plan."
+      intro="Ask Teapot about this post. Your question opens in FlowChat, where it reads the post, the site and the editorial plan."
       suggestions={[
         "Is this post ready to publish?",
         "Suggest a sharper title and excerpt",

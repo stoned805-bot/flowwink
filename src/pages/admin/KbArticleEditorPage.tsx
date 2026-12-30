@@ -363,7 +363,7 @@ export default function KbArticleEditorPage() {
   const ask = isWriter && !isNew ? (
     <AskTab
       subject={`the knowledge base article "${formData.title}" (slug ${formData.slug})`}
-      intro="Ask FlowPilot about this article. Your question opens in FlowChat, where it reads the article and what visitors ask."
+      intro="Ask Teapot about this article. Your question opens in FlowChat, where it reads the article and what visitors ask."
       suggestions={[
         "Is this answer complete and correct?",
         "Which visitor questions does it not answer yet?",

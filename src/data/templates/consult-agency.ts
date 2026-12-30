@@ -496,8 +496,8 @@ export const consultAgencyTemplate: StarterTemplate = {
           type: 'cta',
           data: {
             title: 'Your Website is Already Answering Questions.',
-            subtitle: 'Ask FlowPilot anything — or submit a brief and we\'ll match you in 48 hours. Either way, you get access to our full live network instantly.',
-            buttonText: 'Ask FlowPilot',
+            subtitle: 'Ask Teapot anything — or submit a brief and we\'ll match you in 48 hours. Either way, you get access to our full live network instantly.',
+            buttonText: 'Ask Teapot',
             buttonUrl: '#chat-flowpilot',
             secondaryButtonText: 'Submit a Brief',
             secondaryButtonUrl: '/clients',
@@ -510,7 +510,7 @@ export const consultAgencyTemplate: StarterTemplate = {
           id: 'floating-cta',
           type: 'floating-cta',
           data: {
-            title: 'Ask FlowPilot',
+            title: 'Ask Teapot',
             subtitle: 'Live roster · 24/7 · No waiting',
             buttonText: 'Submit Brief',
             buttonUrl: '/clients',
@@ -563,7 +563,7 @@ export const consultAgencyTemplate: StarterTemplate = {
             eyebrowColor: 'primary',
             titleSize: 'large',
             parallaxEffect: true,
-            primaryButton: { text: 'Ask FlowPilot for a Match', url: '#chat-consultant-finder', variant: 'solid' },
+            primaryButton: { text: 'Ask Teapot for a Match', url: '#chat-consultant-finder', variant: 'solid' },
           },
         },
 
@@ -663,7 +663,7 @@ export const consultAgencyTemplate: StarterTemplate = {
           type: 'team',
           data: {
             title: 'Available Consultants',
-            subtitle: 'A curated selection. Ask FlowPilot to find consultants matching your exact requirements.',
+            subtitle: 'A curated selection. Ask Teapot to find consultants matching your exact requirements.',
             members: [
               { id: 'r1', name: 'Marcus Anderson', role: 'Cloud Architect — AWS & Azure', photo: '/templates/team/jonas-berg.jpg', bio: '12 yrs cloud. AWS Solutions Architect, Azure Expert. Led 3 Fortune 500 migrations. Available Aug.', linkedin: 'https://linkedin.com' },
               { id: 'r2', name: 'Sofia Bergqvist', role: 'Senior React Developer', photo: '/templates/team/elena-vasquez.jpg', bio: '8 yrs frontend. Design systems, TypeScript, Next.js, performance. Available now.', linkedin: 'https://linkedin.com' },
@@ -689,7 +689,7 @@ export const consultAgencyTemplate: StarterTemplate = {
           type: 'chat-launcher',
           data: {
             title: 'Still Not Sure?',
-            subtitle: 'Ask FlowPilot directly. Stack, timeline, budget — it will search the full network and walk you through the match.',
+            subtitle: 'Ask Teapot directly. Stack, timeline, budget — it will search the full network and walk you through the match.',
             placeholder: 'I need a senior DevOps engineer for a 6-month Kubernetes migration...',
             showQuickActions: true,
             quickActionCount: 4,

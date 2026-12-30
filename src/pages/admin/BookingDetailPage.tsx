@@ -248,7 +248,7 @@ export default function BookingDetailPage() {
   const ask = isWriter ? (
     <AskTab
       subject={`the booking ${booking.id} — ${service?.name ?? 'an appointment'} with ${booking.customer_name} on ${longDay} ${when}`}
-      intro="Ask FlowPilot about this booking. Your question opens in FlowChat, where it reads the booking, the customer and the calendar."
+      intro="Ask Teapot about this booking. Your question opens in FlowChat, where it reads the booking, the customer and the calendar."
       suggestions={[
         'What should I know before this meeting?',
         'Find another time that suits the customer',

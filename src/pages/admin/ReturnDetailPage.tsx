@@ -263,7 +263,7 @@ export default function ReturnDetailPage() {
   const ask = isWriter ? (
     <AskTab
       subject={`the return ${ret.rma_number} (return id ${ret.id}) on order ${ret.order_id}${customer ? ` from ${customer}` : ''}`}
-      intro="Ask FlowPilot about this return. Your question opens in FlowChat, where it reads the return, the order and the customer."
+      intro="Ask Teapot about this return. Your question opens in FlowChat, where it reads the return, the order and the customer."
       suggestions={[
         'What is left before this return is settled?',
         'Has this customer returned things before?',

@@ -178,7 +178,7 @@ export default function ContractEditorPage() {
   const ask = isWriter ? (
     <AskTab
       subject={`the contract "${contract.title}" with ${contract.counterparty_name} (contract id ${contract.id})`}
-      intro="Ask FlowPilot about this contract. Your question opens in FlowChat, where it reads the agreement, its obligations and billing."
+      intro="Ask Teapot about this contract. Your question opens in FlowChat, where it reads the agreement, its obligations and billing."
       suggestions={[
         'Summarise what this agreement commits us to',
         'Which clauses are unusual or risky?',

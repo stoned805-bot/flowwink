@@ -257,7 +257,7 @@ export default function ProductRecordPage() {
   const ask = isWriter ? (
     <AskTab
       subject={`the product ${p.id} — ${p.name}`}
-      intro="Ask FlowPilot about this product. Your question opens in FlowChat, where it reads the product, who has it and the quotes it is on."
+      intro="Ask Teapot about this product. Your question opens in FlowChat, where it reads the product, who has it and the quotes it is on."
       suggestions={[
         'Who are the customers for this product?',
         'Improve the description for customers',

@@ -1097,7 +1097,7 @@ export const flowwinkPlatformTemplate: StarterTemplate = {
           id: 'consult-chat',
           type: 'chat-launcher',
           data: {
-            title: 'Ask FlowPilot About Consultants',
+            title: 'Ask Teapot About Consultants',
             subtitle: 'FlowPilot has live access to every consultant profile, their latest assignments, and real-time availability. Ask what you\'d ask a senior recruiter.',
             placeholder: 'Do you have senior React developers available this month with fintech experience?',
             showQuickActions: true,
@@ -1423,7 +1423,7 @@ export const flowwinkPlatformTemplate: StarterTemplate = {
           id: 'services-chat',
           type: 'chat-launcher',
           data: {
-            title: 'Questions? Ask FlowPilot',
+            title: 'Questions? Ask Teapot',
             subtitle: 'FlowPilot knows every service, every availability slot, and every FAQ. Get instant answers — no waiting.',
             placeholder: 'What services do you offer? Can I book for this Saturday?',
             showQuickActions: true,

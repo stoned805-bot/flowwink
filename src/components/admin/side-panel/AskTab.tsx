@@ -51,8 +51,8 @@ export function AskTab({ subject, intro, suggestions }: {
           onKeyDown={(e) => {
             if (e.key === 'Enter' && !e.shiftKey) { e.preventDefault(); ask(q); }
           }}
-          placeholder="Ask FlowPilot…"
-          aria-label="Ask FlowPilot"
+          placeholder="Ask Teapot…"
+          aria-label="Ask Teapot"
           className="min-h-[72px] resize-none pr-10 text-[13px]"
         />
         <Button type="submit" size="sm" disabled={!q.trim()} className="absolute bottom-2 right-2 h-7 w-7 p-0" aria-label="Ask in FlowChat">

@@ -239,7 +239,7 @@ export default function ServiceOrderDetailPage() {
   const ask = isWriter ? (
     <AskTab
       subject={`the service order ${number} (${order.id}) — ${order.title} for ${order.customer_name}`}
-      intro="Ask FlowPilot about this service order. Your question opens in FlowChat, where it reads the order, its visits and the customer."
+      intro="Ask Teapot about this service order. Your question opens in FlowChat, where it reads the order, its visits and the customer."
       suggestions={[
         'Who can take this job, and when?',
         'Summarise the visits for the customer',

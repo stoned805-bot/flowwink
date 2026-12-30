@@ -255,7 +255,7 @@ export const demoCompanyTemplate: StarterTemplate = {
               { value: '68', label: 'Modules available', icon: 'LayoutGrid' },
               { value: '500+', label: 'MCP-exposed skills', icon: 'Sparkles' },
               { value: '24h', label: 'Reset interval', icon: 'Timer' },
-              { value: '0€', label: 'License cost', icon: 'Gift' },
+              { value: '$0', label: 'License cost', icon: 'Gift' },
             ],
           },
         },
