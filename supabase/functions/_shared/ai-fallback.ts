@@ -1,8 +1,7 @@
-// teapot-autoswitch-v1: Groq -> OpenRouter fallback brains for Teapot.
-// Used by the callAi / callAiCompletion wrappers when the primary
-// provider (Gemini) errors, e.g. 429 quota or 503 busy. Keys come from
-// Supabase edge secrets; models are overridable via GROQ_MODEL /
-// OPENROUTER_MODEL secrets. Never log keys.
+// teapot-autoswitch-v2: Groq -> OpenRouter fallback brains for Teapot.
+// Several models per provider are tried in order, so one deprecated
+// model (Groq llama-3.3-70b-versatile died 2026-08-16) cannot kill
+// the chain. The validated model secret goes first. Never log keys.
 export interface TeapotFallback {
   provider: string;
   apiUrl: string;
@@ -10,26 +9,41 @@ export interface TeapotFallback {
   model: string;
 }
 
+function teapotModels(envName: string, defaults: string[]): string[] {
+  const first = Deno.env.get(envName);
+  const all = first ? [first, ...defaults] : defaults;
+  return [...new Set(all)];
+}
+
 export function teapotFallbacks(primaryUrl: string): TeapotFallback[] {
   const out: TeapotFallback[] = [];
   const groqKey = Deno.env.get('GROQ_API_KEY');
   if (groqKey && !primaryUrl.includes('api.groq.com')) {
-    out.push({
-      provider: 'groq',
-      apiUrl: 'https://api.groq.com/openai/v1/chat/completions',
-      apiKey: groqKey,
-      model: Deno.env.get('GROQ_MODEL') || 'llama-3.3-70b-versatile',
-    });
+    for (const model of teapotModels('GROQ_MODEL', [
+      'openai/gpt-oss-120b', 'openai/gpt-oss-20b', 'qwen/qwen3.8-27b',
+    ])) {
+      out.push({
+        provider: 'groq',
+        apiUrl: 'https://api.groq.com/openai/v1/chat/completions',
+        apiKey: groqKey,
+        model,
+      });
+    }
   }
   const orKey = Deno.env.get('OPENROUTER_API_KEY');
   if (orKey && !primaryUrl.includes('openrouter.ai')) {
-    out.push({
-      provider: 'openrouter',
-      apiUrl: 'https://openrouter.ai/api/v1/chat/completions',
-      apiKey: orKey,
-      model: Deno.env.get('OPENROUTER_MODEL') ||
-        'meta-llama/llama-3.3-70b-instruct:free',
-    });
+    for (const model of teapotModels('OPENROUTER_MODEL', [
+      'google/gemma-4-31b-it:free',
+      'meta-llama/llama-3.3-70b-instruct:free',
+      'openrouter/free',
+    ])) {
+      out.push({
+        provider: 'openrouter',
+        apiUrl: 'https://openrouter.ai/api/v1/chat/completions',
+        apiKey: orKey,
+        model,
+      });
+    }
   }
   return out;
 }
