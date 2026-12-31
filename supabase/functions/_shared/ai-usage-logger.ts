@@ -1,3 +1,4 @@
+import { teapotFallbacks } from './ai-fallback.ts';
 /**
  * AI Usage Logger
  *
@@ -75,7 +76,7 @@ function normalizeReasoningParams(
   return out;
 }
 
-export async function callAiCompletion(args: CallAiCompletionArgs): Promise<any> {
+async function callAiCompletionPrimary(args: CallAiCompletionArgs): Promise<any> {
   const start = Date.now();
   let status = 'success';
   let errorMessage: string | undefined;
@@ -235,5 +236,47 @@ export async function logAiUsage(p: LogParams): Promise<void> {
     }
   } catch (e) {
     console.error('[ai-usage-logger] log threw:', (e as any)?.message || e);
+  }
+}
+
+// teapot-autoswitch-v1 wrapper: primary (Gemini) first; on any error
+// auto-jump Groq, then OpenRouter. Only OpenAI-shaped bodies
+// (/chat/completions) fall back; Anthropic-shaped calls pass through.
+export async function callAiCompletion(args: CallAiCompletionArgs): Promise<any> {
+  try {
+    return await callAiCompletionPrimary(args);
+  } catch (primaryError) {
+    if (!args.apiUrl.includes('/chat/completions')) throw primaryError;
+    console.error('[teapot-autoswitch] primary failed, trying fallbacks');
+    for (const fb of teapotFallbacks(args.apiUrl)) {
+      const body: Record<string, unknown> = { ...args.body, model: fb.model };
+      delete body.reasoning_effort;
+      delete body.thinkingConfig;
+      delete body.thinking_config;
+      if (body.max_completion_tokens !== undefined && body.max_tokens === undefined) {
+        body.max_tokens = body.max_completion_tokens;
+      }
+      delete body.max_completion_tokens;
+      if (typeof body.max_tokens === 'number' && body.max_tokens > 8192) {
+        body.max_tokens = 8192;
+      }
+      try {
+        const result = await callAiCompletionPrimary({
+          ...args,
+          apiUrl: fb.apiUrl,
+          apiKey: fb.apiKey,
+          provider: fb.provider,
+          model: fb.model,
+          headers: fb.provider === 'openrouter'
+            ? { 'X-Title': 'Teapot Agency' } : {},
+          body,
+        });
+        console.log(`[teapot-autoswitch] answered by ${fb.provider} (${fb.model})`);
+        return result;
+      } catch {
+        console.error(`[teapot-autoswitch] ${fb.provider} failed, next`);
+      }
+    }
+    throw primaryError;
   }
 }

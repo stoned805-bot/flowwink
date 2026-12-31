@@ -1,3 +1,4 @@
+import { teapotFallbacks } from './ai-fallback.ts';
 /**
  * Unified AI Call Adapter
  * 
@@ -151,7 +152,7 @@ function fromAnthropicResponse(data: any): any {
 /**
  * Make an AI call that works with both OpenAI-compatible and Anthropic APIs
  */
-export async function callAi(options: AiCallOptions): Promise<Response> {
+async function callAiPrimary(options: AiCallOptions): Promise<Response> {
   const { apiKey, apiUrl, model, messages, tools, tool_choice, max_tokens, stream } = options;
 
   if (isAnthropicProvider(apiUrl)) {
@@ -220,5 +221,44 @@ export async function callAi(options: AiCallOptions): Promise<Response> {
       'Content-Type': 'application/json',
     },
     body: JSON.stringify(body),
+  });
+}
+
+// teapot-autoswitch-v1 wrapper: primary (Gemini) first; on any error
+// auto-jump Groq, then OpenRouter, same messages/tools. If all fail,
+// the original primary error response is returned untouched in shape.
+export async function callAi(options: AiCallOptions): Promise<Response> {
+  let primaryStatus = 0;
+  let primaryText = '';
+  let primaryError: unknown = null;
+  try {
+    const resp = await callAiPrimary(options);
+    if (resp.ok) return resp;
+    primaryStatus = resp.status;
+    primaryText = await resp.text();
+    console.error(`[teapot-autoswitch] primary HTTP ${primaryStatus}, trying fallbacks`);
+  } catch (err) {
+    primaryError = err;
+    console.error('[teapot-autoswitch] primary threw, trying fallbacks');
+  }
+  for (const fb of teapotFallbacks(options.apiUrl)) {
+    try {
+      const resp = await callAiPrimary({
+        ...options, apiKey: fb.apiKey, apiUrl: fb.apiUrl, model: fb.model,
+      });
+      if (resp.ok) {
+        console.log(`[teapot-autoswitch] answered by ${fb.provider} (${fb.model})`);
+        return resp;
+      }
+      console.error(`[teapot-autoswitch] ${fb.provider} HTTP ${resp.status}, next`);
+      await resp.text().catch(() => '');
+    } catch {
+      console.error(`[teapot-autoswitch] ${fb.provider} threw, next`);
+    }
+  }
+  if (primaryError) throw primaryError;
+  return new Response(primaryText, {
+    status: primaryStatus || 502,
+    headers: { 'Content-Type': 'application/json' },
   });
 }
