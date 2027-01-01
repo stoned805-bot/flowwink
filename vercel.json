@@ -21,41 +21,41 @@
       "destination": "/teapot/index.html"
     },
     {
-      "source": "/robots\\.txt",
+      "source": "/robots.txt",
       "destination": "/api/robots"
     },
     {
-      "source": "/sitemap\\.xml",
+      "source": "/sitemap.xml",
       "destination": "/api/sitemap"
     },
     {
-      "source": "/llms\\.txt",
+      "source": "/llms.txt",
       "destination": "/api/llms"
     },
     {
-      "source": "/api/feedback/(.*)",
-      "destination": "/api/feedback?sub=$1"
+      "source": "/api/feedback/:path*",
+      "destination": "/api/feedback?sub=:path*"
     },
     {
-      "source": "/mcp(?:/(.*))?",
-      "destination": "/api/mcp?path=$1"
+      "source": "/mcp",
+      "destination": "/api/mcp?path="
     },
     {
-      "source": "/llms-full\\.txt",
+      "source": "/mcp/:path*",
+      "destination": "/api/mcp?path=:path*"
+    },
+    {
+      "source": "/llms-full.txt",
       "destination": "/api/llms?variant=full"
     },
     {
-      "source": "^/(?!api/)(?!assets/)(?!.*\\.[a-zA-Z0-9]{2,5}$)(.*)$",
-      "destination": "/api/html?path=/$1"
-    },
-    {
-      "source": "/(.*)",
-      "destination": "/index.html"
+      "source": "/:path*",
+      "destination": "/api/html?path=/:path*"
     }
   ],
   "headers": [
     {
-      "source": "/(.*)",
+      "source": "/:path*",
       "headers": [
         {
           "key": "X-Content-Type-Options",
