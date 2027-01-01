@@ -1,5 +1,5 @@
 {
-  "buildCommand": "npm run build",
+  "buildCommand": "npm run build && cp dist/index.html dist/app.html && cp dist/teapot/index.html dist/index.html",
   "outputDirectory": "dist",
   "framework": "vite",
   "functions": {
@@ -47,6 +47,14 @@
     {
       "source": "/llms-full.txt",
       "destination": "/api/llms?variant=full"
+    },
+    {
+      "source": "/admin",
+      "destination": "/app.html"
+    },
+    {
+      "source": "/admin/:path*",
+      "destination": "/app.html"
     },
     {
       "source": "/:path*",
