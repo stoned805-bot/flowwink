@@ -3,53 +3,77 @@
   "outputDirectory": "dist",
   "framework": "vite",
   "functions": {
-    "api/mcp.ts": { "maxDuration": 60 }
+    "api/mcp.ts": {
+      "maxDuration": 60
+    }
   },
-  "routes": [
+  "rewrites": [
     {
-      "src": "/(.*)",
-      "headers": {
-        "X-Content-Type-Options": "nosniff",
-        "X-Frame-Options": "SAMEORIGIN",
-        "Referrer-Policy": "strict-origin-when-cross-origin",
-        "Permissions-Policy": "camera=(self), microphone=(self), geolocation=(), payment=(self)"
-      },
-      "continue": true
+      "source": "/",
+      "destination": "/teapot/index.html"
     },
     {
-      "src": "/robots\\.txt",
-      "dest": "/api/robots"
+      "source": "/teapot",
+      "destination": "/teapot/index.html"
     },
     {
-      "src": "/sitemap\\.xml",
-      "dest": "/api/sitemap"
+      "source": "/teapot/",
+      "destination": "/teapot/index.html"
     },
     {
-      "src": "/llms\\.txt",
-      "dest": "/api/llms"
+      "source": "/robots\\.txt",
+      "destination": "/api/robots"
     },
     {
-      "src": "/api/feedback/(.*)",
-      "dest": "/api/feedback?sub=$1"
+      "source": "/sitemap\\.xml",
+      "destination": "/api/sitemap"
     },
     {
-      "src": "/mcp(?:/(.*))?",
-      "dest": "/api/mcp?path=$1"
+      "source": "/llms\\.txt",
+      "destination": "/api/llms"
     },
     {
-      "src": "/llms-full\\.txt",
-      "dest": "/api/llms?variant=full"
+      "source": "/api/feedback/(.*)",
+      "destination": "/api/feedback?sub=$1"
     },
     {
-      "src": "^/(?!api/)(?!assets/)(?!.*\\.[a-zA-Z0-9]{2,5}$)(.*)$",
-      "dest": "/api/html?path=/$1"
+      "source": "/mcp(?:/(.*))?",
+      "destination": "/api/mcp?path=$1"
     },
     {
-      "handle": "filesystem"
+      "source": "/llms-full\\.txt",
+      "destination": "/api/llms?variant=full"
     },
     {
-      "src": "/(.*)",
-      "dest": "/index.html"
+      "source": "^/(?!api/)(?!assets/)(?!.*\\.[a-zA-Z0-9]{2,5}$)(.*)$",
+      "destination": "/api/html?path=/$1"
+    },
+    {
+      "source": "/(.*)",
+      "destination": "/index.html"
+    }
+  ],
+  "headers": [
+    {
+      "source": "/(.*)",
+      "headers": [
+        {
+          "key": "X-Content-Type-Options",
+          "value": "nosniff"
+        },
+        {
+          "key": "X-Frame-Options",
+          "value": "SAMEORIGIN"
+        },
+        {
+          "key": "Referrer-Policy",
+          "value": "strict-origin-when-cross-origin"
+        },
+        {
+          "key": "Permissions-Policy",
+          "value": "camera=(self), microphone=(self), geolocation=(), payment=(self)"
+        }
+      ]
     }
   ]
 }
